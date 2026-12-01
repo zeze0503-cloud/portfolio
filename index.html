@@ -885,7 +885,6 @@ section.block+section.block{border-top:1px solid var(--line)}
         <h1>고객의 문제를 제품으로,<br>제품을 사업으로.</h1>
         <p class="intro">4개 도메인에서 모두 새로 시작하는 사업을 맡아, 기회 발굴부터 상품·제품 출시, 수익화와 성장까지 연결해 온 9년차 <span class="nowrap">상품기획·PO입니다.</span></p>
         <div class="chips"><span class="chip">신규 사업 0→1</span><span class="chip">제품 출시·사업화</span><span class="chip">SQL·데이터 분석</span><span class="chip">바이브 코딩</span></div>
-        <div class="contact-line"><a href="tel:01032042874">010-3204-2874</a><span aria-hidden="true">·</span><a href="mailto:jeehye0503@naver.com">jeehye0503@naver.com</a></div>
       </div>
       <div class="hero-demo mo" id="mo" role="img" aria-label="4개 도메인 주요 성과: 월평균 매출 235% 상승, 패키지 도입 후 매출 2.6배, 신규 제품 회사 매출 비중 약 20%, 모바일웹 구축 후 회원가입률 약 5.4배, 학생 신규 가입자 약 5배, 계약 유지율 95% 이상">
         <div class="mo-card">
@@ -1222,7 +1221,7 @@ section.block+section.block{border-top:1px solid var(--line)}
         <li><b>검증</b><span>출시 후 지표로 사용자 가치와 사업 성과를 함께 확인하고, 개선을 반복합니다.</span></li>
       </ul>
     </div>
-    <div class="end"><span>한지혜 · Portfolio · 2026</span><span><a href="tel:01032042874">010-3204-2874</a> · <a href="mailto:jeehye0503@naver.com">jeehye0503@naver.com</a></span></div>
+    <div class="end"><span>한지혜 · Portfolio · 2026</span></div>
   </div>
 </footer>
 
@@ -1480,7 +1479,7 @@ section.block+section.block{border-top:1px solid var(--line)}
 const seen=new Set();
 if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const id=e.target.id;if(seen.has(id))return;seen.add(id);send('section_view',{section_id:id,section_title:e.target.dataset.title||id});io.unobserve(e.target);}),{threshold:0.35});
 document.querySelectorAll('#introduction,#career,#cases,#closing,article.case[id]').forEach(el=>io.observe(el));}
-document.addEventListener('click',e=>{const a=e.target.closest('a[href^="mailto:"],a[href^="tel:"]');if(a)send('contact_click',{method:a.href.startsWith('mailto')?'email':'phone'});const v=e.target.closest('.shot');if(v)send('image_open',{label:(v.querySelector('figcaption b')||{}).textContent||''});});
+document.addEventListener('click',e=>{const v=e.target.closest('.shot');if(v)send('image_open',{label:(v.querySelector('figcaption b')||{}).textContent||''});});
 })();
 </script>
 </body>
